@@ -86,3 +86,27 @@ __(-1 = fixed regs, 1 = RHL, 2= F-based, 3 = RHL_risk, 4= F_risk, 6 = percent_ch
  - Regulation to change: what regulations are allowed to be adjusted by the HCR during the simulation (1 = bag limit, 2 = minimum size, 3= season length, 4 = all [not working yet])
  - Initial Bin: relevant for the reference point and bmatrix approaches (Mgmt types 8 & 10). Entry needed for others but not used. Current suggested value: 3
 
+4. Run the MSE
+Run the executable. e.g.
+```
+./sinatra.exe
+```
+
+5. Output
+There are several main text output files
+
+`spawbio.out`: Time series of OM spawning biomass
+`totcatch.out`: Time series of OM catch (by fleet)
+`frate.out`: Time series of OM F
+`rbctrack.out`: Output of management and assessment quantities
+`recoutput.out`: Time series of the recreational landings and discards at length
+`recoutput2.out`: Time series of the RDM performance measures by total and state
+
+`rbctrack.out` is the most complicated one. It contains the output of each application of the HCR. Columns correspond to:
+_GF FILL IN HERE_
+
+Additional files that are useful when beginning to set up simulations and checking things are available, and have the `*.junk` extension.
+A larger number of these (more verbose output) can be generated via the "Show detailed Diagnostic files?" switch at the top of `Sinatra.CTL`. It is recommended this set to 0 once happy with how the simulations are set up because writing to these files slows runtime (a bit).  
+
+
+
