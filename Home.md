@@ -67,6 +67,22 @@ This file contains information about the harvest control rules to be implemented
  - Tier rule: This is the type of MP that is implemented. For the summer flounder rec measures MSE, option to choose is _63_.
 (don't worry, there are not 63 distinct types of MP, rather GF tends to begin a new set of tens with each application)
 
-`fluke-recdisc.ctl`: This is the main file that controls the details for the summer flounder MSE.
+_`fluke-recdisc.ctl`_: This is the main file that controls the details for the summer flounder MSE.
 
+ - CV of simulated OFL (not used in MP 63)
+ - CV of risk policy OFL: SSC CV used to derive ABC from the OFL
+ - autocorrelation in assessment estimates: The degree of autocorrelation over time in the pseudo-stock assessment estimates
+ - CV of stock assessment indicators estimates: The magnitude of the precision of the stock assessment. e.g. a value of 0.2 assumes all assessment indicators are lognormal with a 20% CV.
+ - F type: set to 1 (FMSY proxy is FSPR)
+ - M that is used in the assessment/MP
+ - F reference point (FMSY) if F type is set to 1 then this is the SPR level for the target fishing mortality rate (e.g. 0.35 is F35)
+ - Biomass refs (not used here)
+ - Mbase (for Z type hcr) - not used here
+ - Recreational sector allocation: Proportion of ABC allocated to recreational fishery (e.g. 0.45)
+ - Mgmt type, Specific rec measure / HCR that is applied. Options 6+ are relevant for the 2024 rec measures MSE.  
+__(-1 = fixed regs, 1 = RHL, 2= F-based, 3 = RHL_risk, 4= F_risk, 6 = percent_change_RHL, 7 = percent_change_ACL [not coded], 8 = bioref_RHL, 9 = bioref_ACL [not coded], 10 = biomatrix_RHL, 11= nochange)__
+ - Implementation type: Set to 3 to use the RDM as the determinant of the recreational catches and discards. 
+ - Initial year regulations: Values for the regulations assumed to be in place in the first year of MP application. Ordered by  (season length (in days), bag limit, minimum size (inches))
+ - Regulation to change: what regulations are allowed to be adjusted by the HCR during the simulation (1 = bag limit, 2 = minimum size, 3= season length, 4 = all [not working yet])
+ - Initial Bin: relevant for the reference point and bmatrix approaches (Mgmt types 8 & 10). Entry needed for others but not used. Current suggested value: 3
 
