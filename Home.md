@@ -8,11 +8,11 @@ This repository contains the information needed to run the 2024 summer flounder 
 Clone this repository to your computer. e.g. via
 
 ```
-git clone -b fluke-recdisc --single-branch  https://github.com/gavinfay/sinatra.git
+git clone https://github.com/thefaylab/mafmc-recmeasures.git
 ```
 
 You will also want to download the `sinatra` MSE software itself, as it is preferable to compile this on your own machine to ensure things are working properly.  
-Thus, in a different location on your machine, download the newest update of the sinatra repo from the 'fluke-recdisc' branch, e.g.
+Thus, in a different location on your machine, download the sinatra repo, e.g.
 ```
 git clone https://github.com/gavinfay/sinatra.git
 ```
