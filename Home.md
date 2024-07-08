@@ -31,6 +31,21 @@ cd ~/parent-folder/sinatra
 If compilation is successful, this will produce the `sinatra.exe` program.  
 Errors during compilation get sunk to `gav.junk`. Please lodge an issue if you get these - they are likely a consequence of lazy programming by Gavin and variations in compiler strictness about such sloppiness.  
 
+### R package dependencies
+
+You will need to have the following R packages installed (for the recreational demand model and recreational measures control rules):
+
+```
+conflicted
+copula
+data.table
+dplyr
+magrittr
+mgcv
+rlist
+tidyr
+```
+
 ## Workflow for running the MSE
 
 The `mse` directory of this repo contains the files needed to run the MSE.  
